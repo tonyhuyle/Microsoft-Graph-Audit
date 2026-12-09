@@ -182,3 +182,17 @@ No confirmed security vulnerabilities have been established.
 **Security Assessment:** Group memberships were successfully inventoried. No new confirmed security vulnerabilities were identified. The retained Contractors application assignment remains under investigation as OBS-001.
 
 **Script:** [Get-GroupMemberships.ps1](Scripts/Get-GroupMemberships.ps1)
+
+## 9. Group Summary Export
+
+**Objective:** Generate a concise report of Microsoft Entra ID group configurations and membership counts.
+
+**Methodology:** Developed a PowerShell script using `Get-MgGroup`, `Get-MgGroupMemberAsUser`, and `Export-Csv` to summarize group types, membership configurations, and direct user counts.
+
+**Results:**
+- Total groups exported: 9
+- Assigned security groups: 5
+- Dynamic security groups: 1
+- Microsoft 365 groups: 3
+- Groups with no direct user members: 2
+- Total direct user-membership relationships: 21
